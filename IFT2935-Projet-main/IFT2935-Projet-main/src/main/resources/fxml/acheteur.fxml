@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+    xmlns:fx="http://javafx.com/fxml"
+    fx:controller="com.example.controller.AcheteurController">
+
+    <top>
+        <Label text="Espace Acheteur" style="-fx-font-size: 22px; -fx-padding: 10;" />
+    </top>
+
+    <center>
+        <VBox spacing="20">
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15"/>
+            </padding>
+            <VBox spacing="10">
+                <Label text="Produits disponibles" style="-fx-font-size: 16px;" />
+
+                <TableView fx:id="tableProduits" prefHeight="250">
+                    <columns>
+                        <TableColumn fx:id="colId" text="ID" prefWidth="60" />
+                        <TableColumn fx:id="colNom" text="Nom" prefWidth="150" />
+                        <TableColumn fx:id="colSpec" text="Spec" prefWidth="150" />
+                        <TableColumn fx:id="colPrix" text="Prix" prefWidth="100" />
+                    </columns>
+                </TableView>
+            </VBox>
+
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Montant de l'offre :" />
+                <TextField fx:id="champMontant" promptText="Ex: 120.00" />
+                <Button text="Faire une offre" onAction="#makeOffer" />
+            </HBox>
+
+            <VBox spacing="10">
+                <Label text="Mes offres" style="-fx-font-size: 16px;" />
+
+                <TableView fx:id="tableOffres" prefHeight="250">
+                    <columns>
+                        <TableColumn fx:id="colIdOffre" text="ID Offre" prefWidth="80" />
+                        <TableColumn fx:id="colMontant" text="Montant" prefWidth="100" />
+                        <TableColumn fx:id="colStatut" text="Statut" prefWidth="100" />
+                        <TableColumn fx:id="colDate" text="Date" prefWidth="120" />
+                        <TableColumn fx:id="colProduit" text="Produit" prefWidth="100" />
+                    </columns>
+                </TableView>
+            </VBox>
+        </VBox>
+    </center>
+
+</BorderPane>

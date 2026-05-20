@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+    xmlns:fx="http://javafx.com/fxml"
+    fx:controller="com.example.controller.MainController"
+    spacing="15" alignment="CENTER" style="-fx-padding: 20;">
+
+    <Label text="Login" style="-fx-font-size: 22px;" />
+
+    <TextField fx:id="champPseudo" promptText="Username" />
+    <PasswordField fx:id="champMdp" promptText="Password" />
+
+    <HBox spacing="10">
+        <Button text="Login" onAction="#login" />
+        <Button text="Open SQL Runner" onAction="#openRequetesRunner" />
+    </HBox>
+
+    <Label fx:id="labelError" textFill="red" />
+
+</VBox>

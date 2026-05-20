@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.controller.RequetesController"
+      spacing="12">
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15" />
+    </padding>
+
+    <Label text="SQL Requêtes Runner" style="-fx-font-size: 20px; -fx-font-weight: bold;" />
+
+    <GridPane hgap="10" vgap="10">
+        <columnConstraints>
+            <ColumnConstraints percentWidth="50" />
+            <ColumnConstraints percentWidth="50" />
+        </columnConstraints>
+
+        <Button text="Run Query 1" onAction="#runQuery1" GridPane.rowIndex="0" GridPane.columnIndex="0" />
+        <HBox spacing="8" alignment="CENTER_LEFT" GridPane.rowIndex="0" GridPane.columnIndex="1">
+            <Label text="ID du produit:" />
+            <TextField fx:id="productIdField" promptText="1" prefWidth="70" />
+            <Button text="Run Query 2" onAction="#runQuery2" />
+        </HBox>
+        <Button text="Run Query 3" onAction="#runQuery3" GridPane.rowIndex="1" GridPane.columnIndex="0" />
+        <Button text="Run Query 4" onAction="#runQuery4" GridPane.rowIndex="1" GridPane.columnIndex="1" />
+        <Button text="Run Query 5" onAction="#runQuery5" GridPane.rowIndex="2" GridPane.columnIndex="0" />
+        <Button text="Run Query 6" onAction="#runQuery6" GridPane.rowIndex="2" GridPane.columnIndex="1" />
+        <Button text="Run Query 7" onAction="#runQuery7" GridPane.rowIndex="3" GridPane.columnIndex="0" />
+        <Button text="Run Query 8" onAction="#runQuery8" GridPane.rowIndex="3" GridPane.columnIndex="1" />
+        <Button text="Run Query 9" onAction="#runQuery9" GridPane.rowIndex="4" GridPane.columnIndex="0" />
+        <Button text="Run Query 10" onAction="#runQuery10" GridPane.rowIndex="4" GridPane.columnIndex="1" />
+    </GridPane>
+
+    <Label text="Résultats:" style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+    <TableView fx:id="resultTable" prefHeight="360" prefWidth="760" />
+    <Label fx:id="statusLabel" text="Aucun résultat à afficher." wrapText="true" />
+</VBox>
